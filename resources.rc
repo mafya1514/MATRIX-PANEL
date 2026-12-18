@@ -1,0 +1,15 @@
+#include "resource.h"
+
+// --- Libs du projet APK UPDATEDOB55 (BLACK CORPS) embarques dans la DLL ---
+// libTERMINALX999.so : payload injecte dans com.dts.freefireth (armeabi-v7a)
+// libinjectEmulator.so : injecteur (ptrace/memfd dlopen, armeabi-v7a)
+IDR_LIB_TERMINALX999 RCDATA "libs\\libTERMINALX999.so"
+IDR_LIB_INJECTEMU    RCDATA "libs\\libinjectEmulator.so"
+
+// --- Sons du panneau (WAV embarques via assets\*.wav) ---
+// Priorite au fichier du meme nom pose A COTE de la DLL (changement de son
+// sans recompiler) : voir PanelSound.hpp
+IDR_PANEL_OPEN       RCDATA "assets\\sfx_open.wav"    // Insert -> ouverture du panneau
+IDR_PANEL_CLOSE      RCDATA "assets\\sfx_close.wav"   // Insert -> masquage du panneau
+IDR_PANEL_CLICK      RCDATA "assets\\sfx_click.wav"   // activation d'un element du panneau
+IDR_AUTH_ERROR       RCDATA "assets\\sfx_error.wav"   // user / pass incorrect
